@@ -1,0 +1,27 @@
+
+.container {
+    display: flex;   
+    justify-content: center;   
+    align-items: center; 
+    gap: 30px;
+    height: 100vh; 
+    background-color: #f0f0f0;
+    border: 5px solid #333;
+}
+
+
+.box {
+    width: 100px;
+    height: 100px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-size: 2rem;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.box1 { background-color: #e74c3c; } /* Red */
+.box2 { background-color: #3498db; } /* Blue */
+.box3 { background-color: #2ecc71; } /* Green */
